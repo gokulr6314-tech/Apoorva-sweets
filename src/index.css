@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+html, body {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
+
+@theme {
+  --color-maroon: #5C2E0C;
+  --color-gold: #C9971C;
+  --color-gold-light: #D4AF37;
+  --color-cream: #FDF6E9;
+  --font-serif: 'Playfair Display', "Georgia", serif;
+  --font-brand: 'Playfair Display', serif;
+}
+
+/* Fallback & Custom Utility Classes for the "Bold Typography" theme */
+.serif {
+  font-family: 'Georgia', serif;
+}
+
+.bg-cream {
+  background-color: #FDF6E9;
+}
+
+.text-gold {
+  color: #C9971C;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #C9971C 0%, #E5B94C 100%);
+}
+
+.border-gold {
+  border-color: #C9971C;
+}
+
+.text-maroon {
+  color: #5C2E0C;
+}
+
+.decorative-line::before, .decorative-line::after {
+  content: '';
+  height: 1px;
+  width: 40px;
+  background: #C9971C;
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 10px;
+}
+
+/* Custom utility to hide scrollbars */
+@utility scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+  &::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+}
+
+/* Fluid keyframe animations */
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleUp {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Utility animation wrapper classes */
+@utility animate-slide-up {
+  animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@utility animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@utility animate-scale-up {
+  animation: scaleUp 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Fluid active states for mobile thumb selectors */
+button {
+  -webkit-tap-highlight-color: transparent;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Apoorva Sweets",
+  "description": "Vibrant, premium, and festive mobile-first experience for Apoorva Sweets - traditional Indian sweets, custom box builder, cakes, puffs, and savouries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
